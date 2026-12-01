@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Atul Diwedi 👋
 
-<!--
-**atul-diwedi-qa/atul-diwedi-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Automation Engineer** focused on backend and API testing.
+Based in Bengaluru, India.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages:** Java, SQL, TypeScript
+- **API automation:** RestAssured, Postman
+- **Other tools:** Selenium, HTTP Toolkit, GCP Log Explorer
+- **Databases:** PostgreSQL, MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+**[API Automation Project](link-to-your-repo)**: automated REST API tests
+built with Java and RestAssured.
+
+## Get in touch
+[LinkedIn](https://www.linkedin.com/in/atul-diwedi01aaap20) · atul1212kr@gmail.com
